@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    cpus: 1.5
+    mem_limit: 1500m
+    environment:
+      - LITELLM_BASE_URL=${LITELLM_BASE_URL}
+      - LITELLM_API_KEY=${LITELLM_API_KEY}
+      - VEZILKA_BASE_URL=${VEZILKA_BASE_URL}
+      - VEZILKA_API_KEY=${VEZILKA_API_KEY}

@@ -1,0 +1,13 @@
+{
+    "WER_raw": 0.05996231928278923,
+    "WER_corrected": 0.05996231928278923,
+    "CER_raw": 0.012572949314342123,
+    "CER_corrected": 0.012572949314342123,
+    "medical_precision": 0.0,
+    "medical_recall": 0.0,
+    "medical_f1": 0.0,
+    "number_accuracy": 1.0,
+    "latency": 1.3554000000000002,
+    "audio_duration": 12.891883333333332,
+    "RTF": 0.12318916666666668
+}

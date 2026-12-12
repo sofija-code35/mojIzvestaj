@@ -1,0 +1,6 @@
+streamlit
+openai
+numpy
+soundfile
+imageio-ffmpeg
+fpdf2
