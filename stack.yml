@@ -6,4 +6,4 @@ ingress:
     port: 8501
     primary: true
     access:
-      type: team
+      type: public
